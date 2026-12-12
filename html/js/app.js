@@ -512,7 +512,7 @@
                     if (typeof elem.hop != "undefined") {
                         const min = typeof elem.min == "undefined" ? 0 : elem.min;
 
-                        if (min > 0 && min == elem.value)
+                        if (min > 0 && min == elem.value && elem.hop > min)
                             elem.value = 0;
 
                         if (Number.isInteger(elem.hop)) {
@@ -2135,7 +2135,7 @@
 
                                                 const min = typeof elem.min == "undefined" ? 0 : elem.min;
 
-                                                if (min > 0 && min == elem.value)
+                                                if (min > 0 && min == elem.value && elem.hop > min)
                                                     elem.value = 0;
 
 
@@ -2169,7 +2169,7 @@
 
                                             const min = typeof elem.min == "undefined" ? 0 : elem.min;
 
-                                            if (min > 0 && min == elem.value)
+                                            if (min > 0 && min == elem.value && elem.hop > min)
                                                 elem.value = 0;
 
 
@@ -2202,7 +2202,7 @@
 
                                                 const min = typeof elem.min == "undefined" ? 0 : elem.min;
 
-                                                if (min > 0 && min == elem.value)
+                                                if (min > 0 && min == elem.value && elem.hop > min)
                                                     elem.value = 0;
 
 
